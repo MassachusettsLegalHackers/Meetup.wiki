@@ -57,19 +57,18 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * Margo Tank (views): [Court Wins Set Important Precedent for Paperless Mortgages](http://www.nationalmortgagenews.com/news/compliance-regulation/court-wins-set-important-precedent-for-paperless-mortgages-1078467-1.html)
 
-### Other Helpful Materials
-
-* Joint briefing paper by the Mortgage Industry Standards Maintenance Organization (MISMO®), the Electronic Signature and Records Association (ESRA), and the American Land Title Association (ALTA) - [Case Closed: eNotes Are Legal - An Analysis of eNote Enforceability Nationwide](https://www.pria.us/files/resource_library_files/eRecording_eXcellence/eNoteWhitePaper.pdf)
-
-* ABA article using check-lists to highlight basic issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf also here: http://www.lenders360blog.com/2016/01/esign-commercial-finance-a-license-to-trash-the-original-note
-
-### Issues and Options for "Control" of Transferable Record
+## Issues and Options for "Control" of Transferable Record
 
 * Definition of "Control" for valid Transferable Record according to the [Freddie Mac eMortgage Guide - Version 5.0](http://www.freddiemac.com/singlefamily/pdf/eMortgage_Guide.pdf)(see Appendix A: eMortgage Guide Glossary, pg 26)
 > Control means that a Person has Control of an eNote if a system employed for evidencing the transfer of interests in the eNote reliably establishes that Person is the Person to whom the eNote was issued or transferred pursuant to Section 16 of UETA and Title II, Section 201 of ESIGN.
 
 * The Defining Case of [Good v. Wells Fargo Bank](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf)
-
 (also, see this commentary by Brooklyn Law School professor David Reiss [Whitman on Foreclosing on E-Note](http://www.refinblog.com/whitman-on-foreclosing-on-e-note)
+
+### General Overviews and Guidance on Transferable Records
+
+* ABA article using check-lists to highlight basic issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf also Lenders360 [version of this article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-a-license-to-trash-the-original-note) and the [prior article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-on-the-bank-report-card-in-2016) framing the issues
+
+* Joint briefing paper by the Mortgage Industry Standards Maintenance Organization (MISMO®), the Electronic Signature and Records Association (ESRA), and the American Land Title Association (ALTA) - [Case Closed: eNotes Are Legal - An Analysis of eNote Enforceability Nationwide](https://www.pria.us/files/resource_library_files/eRecording_eXcellence/eNoteWhitePaper.pdf)
 
 ## General [Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
