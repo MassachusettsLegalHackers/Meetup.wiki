@@ -20,8 +20,19 @@ The goal for this hack night is to develop a bullet list of potentially importan
 
 * http://www.kohler.com/corp/supplier/EDI.pdf
 
+* https://www.ameren.com/-/media/corporate-site/Files/BusinessPartners/RetailElectricSuppliers/CC_EDITradingPartnerAgreement.pdf
+
 # Electronic Transferable Records materials: 
 
+* Warehouse Receipts: [https://www.law.cornell.edu/ucc/7/7-202](https://www.law.cornell.edu/ucc/7/7-202)
+
+* Example Electronic Warehouse Receipt System: [LMEShied](http://www.lme.com/~/media/Files/Systems/LME%20Shield/LMEShield%20Brochure%206pp%20AW3%20Web%20(2).pdf)
+
+* Mortgage Notes:  
+
+* [Proving A Lender Is Entitled To Enforce An Electronic Promissory Note](http://commercialforeclosureblog.typepad.com/indiana_commercial_forecl/2015/12/proving-a-lender-is-entitled-to-enforce-an-electronic-promissory-note.html) regarding the [ Good v. Wells Fargo](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf)
+
+* Uniform Law Commission [Electronic Registry for Residential Mortgage Notes](http://www.uniformlaws.org/Committee.aspx?title=Electronic%20Registry%20for%20Residential%20Mortgage%20Notes)
 
 ## UETA/ESIGN 
 
@@ -31,7 +42,7 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * Electronic Signatures in Global and National Commerce Act (ESIGN): [https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm](https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm)
 
-## UNCITRAL: 
+## UNCITRAL
 
 * Working Group on Electronic Transferable Records: [http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html](http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html)
 
@@ -70,5 +81,7 @@ The legal validity of Electronic Transferable Records was explicitly established
 * ABA article using check-lists to highlight basic issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf also Lenders360 [version of this article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-a-license-to-trash-the-original-note) and the [prior article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-on-the-bank-report-card-in-2016) framing the issues
 
 * Joint briefing paper by the Mortgage Industry Standards Maintenance Organization (MISMO®), the Electronic Signature and Records Association (ESRA), and the American Land Title Association (ALTA) - [Case Closed: eNotes Are Legal - An Analysis of eNote Enforceability Nationwide](https://www.pria.us/files/resource_library_files/eRecording_eXcellence/eNoteWhitePaper.pdf)
+
+* [Fannie Mae eClosings and eMortgages Page](https://www.fanniemae.com/singlefamily/emortgage)
 
 ## General [Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
