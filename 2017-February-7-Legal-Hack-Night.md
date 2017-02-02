@@ -24,23 +24,18 @@ The goal for this hack night is to develop a bullet list of potentially importan
 
 # Electronic Transferable Records materials: 
 
-* Warehouse Receipts: [https://www.law.cornell.edu/ucc/7/7-202](https://www.law.cornell.edu/ucc/7/7-202)
-
-* Example Electronic Warehouse Receipt System: [LMEShied](http://www.lme.com/~/media/Files/Systems/LME%20Shield/LMEShield%20Brochure%206pp%20AW3%20Web%20(2).pdf)
-
-* Mortgage Notes:  
-
-* [Proving A Lender Is Entitled To Enforce An Electronic Promissory Note](http://commercialforeclosureblog.typepad.com/indiana_commercial_forecl/2015/12/proving-a-lender-is-entitled-to-enforce-an-electronic-promissory-note.html) regarding the [ Good v. Wells Fargo](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf)
-
-* Uniform Law Commission [Electronic Registry for Residential Mortgage Notes](http://www.uniformlaws.org/Committee.aspx?title=Electronic%20Registry%20for%20Residential%20Mortgage%20Notes)
-
-## UETA/ESIGN 
+## Federal and Uniform State Law
 
 The legal validity of Electronic Transferable Records was explicitly established in the US through UETA (as uniform state law) and ESIGN (federally), both of which (broadly) were implementations of the UNCITRAL Model Law on Electronic Commerce. 
 
+* Electronic Signatures in Global and National Commerce Act (ESIGN): [https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm](https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm)
+
 * Uniform Electronic Transaction Act (UETA): [http://www.uniformlaws.org/Act.aspx?title=Electronic%20Transactions%20Act](http://www.uniformlaws.org/Act.aspx?title=Electronic%20Transactions%20Act)
 
-* Electronic Signatures in Global and National Commerce Act (ESIGN): [https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm](https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm)
+* UCC Article 7 Warehouse Receipts: [https://www.law.cornell.edu/ucc/7/7-202](https://www.law.cornell.edu/ucc/7/7-202)
+
+* In the Pipeline: Uniform Law Commission [Electronic Registry for Residential Mortgage Notes](http://www.uniformlaws.org/Committee.aspx?title=Electronic%20Registry%20for%20Residential%20Mortgage%20Notes)
+
 
 ## UNCITRAL
 
@@ -56,9 +51,8 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * [A/CN.9/WG.IV/WP.139/Add.2 - Draft Model Law on Electronic Transferable Records](http://daccess-ods.un.org/access.nsf/Get?OpenAgent&DS=A/CN.9/WG.IV/WP.139/Add.2&Lang=E)
 
-## Articles
 
-### On-Point Article by Awesome Legal Thought Leaders 
+## Good Background Materials
 
 * John Gregory: [UNCITRAL – Electronic Transferable Records – Moving Right Along](http://www.slaw.ca/2012/12/04/uncitral-electronic-transferable-records-moving-right-along)
 
@@ -68,15 +62,7 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * Margo Tank (views): [Court Wins Set Important Precedent for Paperless Mortgages](http://www.nationalmortgagenews.com/news/compliance-regulation/court-wins-set-important-precedent-for-paperless-mortgages-1078467-1.html)
 
-## Issues and Options for "Control" of Transferable Record
-
-* Definition of "Control" for valid Transferable Record according to the [Freddie Mac eMortgage Guide - Version 5.0](http://www.freddiemac.com/singlefamily/pdf/eMortgage_Guide.pdf)(see Appendix A: eMortgage Guide Glossary, pg 26)
-> Control means that a Person has Control of an eNote if a system employed for evidencing the transfer of interests in the eNote reliably establishes that Person is the Person to whom the eNote was issued or transferred pursuant to Section 16 of UETA and Title II, Section 201 of ESIGN.
-
-* The Defining Case of [Good v. Wells Fargo Bank](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf)
-(also, see this commentary by Brooklyn Law School professor David Reiss [Whitman on Foreclosing on E-Note](http://www.refinblog.com/whitman-on-foreclosing-on-e-note)
-
-### General Overviews and Guidance on Transferable Records
+* Example Electronic Warehouse Receipt System: [LMEShied](http://www.lme.com/~/media/Files/Systems/LME%20Shield/LMEShield%20Brochure%206pp%20AW3%20Web%20(2).pdf)
 
 * ABA article using check-lists to highlight basic issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf also Lenders360 [version of this article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-a-license-to-trash-the-original-note) and the [prior article](http://www.lenders360blog.com/2016/01/esign-commercial-finance-on-the-bank-report-card-in-2016) framing the issues
 
@@ -84,4 +70,12 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * [Fannie Mae eClosings and eMortgages Page](https://www.fanniemae.com/singlefamily/emortgage)
 
-## General [Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
+## "Control" of Transferable Records: Issues and Options 
+
+* Definition of "Control" for valid Transferable Record according to the [Freddie Mac eMortgage Guide - Version 5.0](http://www.freddiemac.com/singlefamily/pdf/eMortgage_Guide.pdf)(see Appendix A: eMortgage Guide Glossary, pg 26)
+> Control means that a Person has Control of an eNote if a system employed for evidencing the transfer of interests in the eNote reliably establishes that Person is the Person to whom the eNote was issued or transferred pursuant to Section 16 of UETA and Title II, Section 201 of ESIGN.
+
+* The Defining Case of [Good v. Wells Fargo Bank](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf) and this excellent analysis and summary [Proving A Lender Is Entitled To Enforce An Electronic Promissory Note](http://commercialforeclosureblog.typepad.com/indiana_commercial_forecl/2015/12/proving-a-lender-is-entitled-to-enforce-an-electronic-promissory-note.html)
+(also, see this commentary by Brooklyn Law School professor David Reiss [Whitman on Foreclosing on E-Note](http://www.refinblog.com/whitman-on-foreclosing-on-e-note)
+
+## Comprehensive [Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
