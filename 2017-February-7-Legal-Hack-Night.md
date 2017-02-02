@@ -6,23 +6,32 @@ Join us for a focused legal hack session with Mark Weber of the MIT Digital Curr
 
 The general idea is to refactor legally valid and enforceable warehouse receipts from paper documents to digital records. For purposes of making good progress and helping to provide a solid starting point to work with, we will explore:
 
-1) Identifying system design requirements or constraints by starting with a walk through of the rules governing "Transferable Records" under UETA and ESIGN; and
+1) Identifying system design requirements or constraints by starting with a walk through of the rules governing **"Transferable Records"** under UETA and ESIGN; and
 
-2) Identifying contract design requirements or constraints by starting with a walkthrough of a standard, international "Trading Partner Agreement" appropriate for participation in relatively open commerce platforms, exchange networks and multi-player market systems (not a big buyer supply chain trading partner).  
+2) Identifying contract design requirements or constraints by starting with a walkthrough of a standard, international **"Trading Partner Agreement"** appropriate for participation in relatively open commerce platforms, exchange networks and multi-player market systems (not a big buyer supply chain trading partner).  
 
 The goal for this hack night is to develop a bullet list of potentially important legal requirements, constraints and other design goals derived from a rapid but focused walk through of relevant legal rules.  The intention is to derive that bullet list from legal rules governing warehouse receipts in the form of electronic transferable records in the practical context of some likely types of rules governing parties using the digital warehouse receipt system derived from very standard trading partner and other commercial umbrella agreements.  While these two sources are far from comprehensive sets of all the legal rules impacting a system for digital warehouse receipts, they do provide a core "DNA-like" set of coherent, widely accepted, authoritative, definite, timely, relevant and achievable foundation to build upon.
 
 ------- Background/Contextual Materials -------- 
 
-## Trading Partner Agreement Standard Examples: 
+# Trading Partner Agreement Standard Examples: 
 
 * http://www.aia-aerospace.org/exchange-agreements
 
 * http://www.kohler.com/corp/supplier/EDI.pdf
 
-## Electronic Transferable Records materials: 
+# Electronic Transferable Records materials: 
 
-### UNCITRAL: 
+
+## UETA/ESIGN 
+
+The legal validity of Electronic Transferable Records was explicitly established in the US through UETA (as uniform state law) and ESIGN (federally), both of which (broadly) were implementations of the UNCITRAL Model Law on Electronic Commerce. 
+
+* Uniform Electronic Transaction Act (UETA): [http://www.uniformlaws.org/Act.aspx?title=Electronic%20Transactions%20Act](http://www.uniformlaws.org/Act.aspx?title=Electronic%20Transactions%20Act)
+
+* Electronic Signatures in Global and National Commerce Act (ESIGN): [https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm](https://www.gpo.gov/fdsys/pkg/PLAW-106publ229/html/PLAW-106publ229.htm)
+
+## UNCITRAL: 
 
 * Working Group on Electronic Transferable Records: [http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html](http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html)
 
@@ -34,12 +43,25 @@ The goal for this hack night is to develop a bullet list of potentially importan
 
 * [A/CN.9/WG.IV/WP.139/Add.1 - Draft Model Law on Electronic Transferable Records](http://daccess-ods.un.org/access.nsf/Get?OpenAgent&DS=A/CN.9/WG.IV/WP.139/Add.1&Lang=E)
 
-* [A/CN.9/WG.IV/WP.139/Add.2 - Draft Model Law on Electronic Transferable Records](
+* [A/CN.9/WG.IV/WP.139/Add.2 - Draft Model Law on Electronic Transferable Records](http://daccess-ods.un.org/access.nsf/Get?OpenAgent&DS=A/CN.9/WG.IV/WP.139/Add.2&Lang=E)
 
-* Bibliography of sources: https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc
+## Articles
 
-### UETA/ESIGN The legal validity of Electronic Transferable Records was explicitly established in the US through UETA (as uniform state law) and ESIGN (federally), both of which (broadly) were implementations of the UNCITRAL Model Law on Electronic Commerce. 
+### On-Point Article by Awesome Legal Thought Leaders 
 
-* 
+* John Gregory: [UNCITRAL – Electronic Transferable Records – Moving Right Along](http://www.slaw.ca/2012/12/04/uncitral-electronic-transferable-records-moving-right-along)
+
+* Jane Winn: [What is a Transferable Record and Who Cares?](http://www.bu.edu/law/journals-archive/scitech/volume72/winn.pdf)
+
+* Candace M. Jones: [GOING PAPERLESS - Transferable Records and Electronic Chattel Paper](http://files.ali-cle.org/thumbs/datastorage/lacidoirep/articles/PL_TPL0207-JONES_thumb.pdf)
+
+* : [MERS – TOO MANY DEAD DUCKS](https://deadlyclear.wordpress.com/2013/04/27/mers-too-many-dead-ducks/#more-4005)
+
+### Other Helpful Materials
+
+* Joint briefing paper by the Mortgage Industry Standards Maintenance Organization (MISMO®), the Electronic Signature and Records Association (ESRA), and the American Land Title Association (ALTA) - [Case Closed: eNotes Are Legal - An Analysis of eNote Enforceability Nationwide](https://www.pria.us/files/resource_library_files/eRecording_eXcellence/eNoteWhitePaper.pdf)
+  
+* [Bibliography of relevant articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
+
 
 * ABA article highlighting issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf
