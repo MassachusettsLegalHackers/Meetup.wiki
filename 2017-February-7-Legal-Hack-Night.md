@@ -78,4 +78,13 @@ The legal validity of Electronic Transferable Records was explicitly established
 * The Defining Case of [Good v. Wells Fargo Bank](http://www.in.gov/judiciary/opinions/pdf/09291401mpb.pdf) and this excellent analysis and summary [Proving A Lender Is Entitled To Enforce An Electronic Promissory Note](http://commercialforeclosureblog.typepad.com/indiana_commercial_forecl/2015/12/proving-a-lender-is-entitled-to-enforce-an-electronic-promissory-note.html)
 (also, see this commentary by Brooklyn Law School professor David Reiss [Whitman on Foreclosing on E-Note](http://www.refinblog.com/whitman-on-foreclosing-on-e-note)
 
-## Comprehensive [Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
+## Relevant Interests of Mark Weber
+
+* [NatLaw Presents to the Mexican Ministry of Economy and the MIT Media Lab its Draft Legislative Proposal for Enabling the Issuance, Transfer and Collateralization of Electronic Warehouse Receipts in Mexico](http://www.natlaw.com/news/natlaw-presents-mexican-ministry-economy-and-mit-media-lab-its-draft-legislative-proposal)
+
+* [Enabling Electronic Warehouse Receipts in Mexico](https://www.youtube.com/watch?v=Hyk1hRM-NME&feature=youtu.be)
+
+# Comprehensive Bibliography
+
+[UNCITRAL Bibliography of Relevant Articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
+
