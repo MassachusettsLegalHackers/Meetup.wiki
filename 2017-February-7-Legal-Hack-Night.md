@@ -55,13 +55,13 @@ The legal validity of Electronic Transferable Records was explicitly established
 
 * Candace M. Jones: [GOING PAPERLESS - Transferable Records and Electronic Chattel Paper](http://files.ali-cle.org/thumbs/datastorage/lacidoirep/articles/PL_TPL0207-JONES_thumb.pdf)
 
-* : [MERS – TOO MANY DEAD DUCKS](https://deadlyclear.wordpress.com/2013/04/27/mers-too-many-dead-ducks/#more-4005)
+* Margo Tank (views): [Court Wins Set Important Precedent for Paperless Mortgages](http://www.nationalmortgagenews.com/news/compliance-regulation/court-wins-set-important-precedent-for-paperless-mortgages-1078467-1.html)
 
 ### Other Helpful Materials
 
 * Joint briefing paper by the Mortgage Industry Standards Maintenance Organization (MISMO®), the Electronic Signature and Records Association (ESRA), and the American Land Title Association (ALTA) - [Case Closed: eNotes Are Legal - An Analysis of eNote Enforceability Nationwide](https://www.pria.us/files/resource_library_files/eRecording_eXcellence/eNoteWhitePaper.pdf)
-  
-* [Bibliography of relevant articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
 
 
 * ABA article highlighting issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf
+  
+* [Bibliography of relevant articles:](https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc)
