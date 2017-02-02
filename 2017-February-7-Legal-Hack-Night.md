@@ -14,24 +14,32 @@ The goal for this hack night is to develop a bullet list of potentially importan
 
 ------- Background/Contextual Materials -------- 
 
-Trading Partner Agreement Standard Examples: 
+## Trading Partner Agreement Standard Examples: 
 
 * http://www.aia-aerospace.org/exchange-agreements
 
 * http://www.kohler.com/corp/supplier/EDI.pdf
 
-Electronic Transferable Records materials: 
+## Electronic Transferable Records materials: 
 
-Current UNCITRAL Drafts: 
+### UNCITRAL: 
 
-* A/CN.9/897 - Report of Working Group IV (Electronic Commerce) on the work of its fifty-fourth session
+* Working Group on Electronic Transferable Records: [http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html](http://www.uncitral.org/uncitral/en/commission/working_groups/4Electronic_Commerce.html)
 
-* A/CN.9/WG.IV/WP.138 - Annotated provisional agenda
+* A/CN.9/897 - Report of Working Group IV (Electronic Commerce) on the work of its fifty-fourth session: [https://documents-dds-ny.un.org/doc/UNDOC/GEN/V16/097/10/PDF/V1609710.pdf?OpenElement](https://documents-dds-ny.un.org/doc/UNDOC/GEN/V16/097/10/PDF/V1609710.pdf?OpenElement)
 
-* A/CN.9/WG.IV/WP.139 - Draft Model Law on Electronic Transferable Records
+* Higher Level Model Law on E-Commerce: [http://www.uncca.org/working-groups/working-group-iv](http://www.uncca.org/working-groups/working-group-iv)
 
-* A/CN.9/WG.IV/WP.139/Add.1 - Draft Model Law on Electronic Transferable Records
+* [A/CN.9/WG.IV/WP.139 - Draft Model Law on Electronic Transferable Records](http://daccess-ods.un.org/access.nsf/Get?OpenAgent&DS=A/CN.9/WG.IV/WP.139&Lang=E)
 
-* A/CN.9/WG.IV/WP.139/Add.2 - Draft Model Law on Electronic Transferable Records
+* [A/CN.9/WG.IV/WP.139/Add.1 - Draft Model Law on Electronic Transferable Records](http://daccess-ods.un.org/access.nsf/Get?OpenAgent&DS=A/CN.9/WG.IV/WP.139/Add.1&Lang=E)
 
-Note: The legal validity of Electronic Transferable Records was explicitly established in the US through UETA (as uniform state law) and ESIGN (federally), both of which (broadly) were implementations of the UNCITRAL Model Law on Electronic Commerce. 
+* [A/CN.9/WG.IV/WP.139/Add.2 - Draft Model Law on Electronic Transferable Records](
+
+* Bibliography of sources: https://www.zotero.org/groups/bibliography_of_recent_writings_related_to_the_work_of_uncitral/items/collectionKey/A7XM8389/order/dateModified/sort/desc
+
+### UETA/ESIGN The legal validity of Electronic Transferable Records was explicitly established in the US through UETA (as uniform state law) and ESIGN (federally), both of which (broadly) were implementations of the UNCITRAL Model Law on Electronic Commerce. 
+
+* 
+
+* ABA article highlighting issues with scanned images as transferable records: http://www.americanbar.org/content/dam/aba/publishing/rpte_ereport/2015/6-November/technology_ml.authcheckdam.pdf
